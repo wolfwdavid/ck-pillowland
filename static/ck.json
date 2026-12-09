@@ -1,0 +1,15 @@
+{
+	"slug": "pillowland",
+	"name": "Pillowland",
+	"version": "1.0.0",
+	"blurb": "An illustrated children's story about Miko, a dreamy, clumsy child who finds a soft alternate world, drafted in chapters with characters and locations.",
+	"repo": "wolfwdavid/ck-pillowland",
+	"live": "https://wolfwdavid.github.io/ck-pillowland/",
+	"data": {
+		"kind": "collection",
+		"notes": 7,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
